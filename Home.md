@@ -11,6 +11,6 @@ Its functions cover:
 - rapid moves (speed is not added by FreeCAD to GCODE)
 
 # Index
-- FAQ
+- [FAQ](https://github.com/clsergent/Snapmaker2Postprocessor/wiki/FAQ)
 - [Sources](https://github.com/clsergent/Snapmaker2Postprocessor/wiki/Sources)
 - [License](https://github.com/clsergent/Snapmaker2Postprocessor/blob/master/LICENSE.md)
