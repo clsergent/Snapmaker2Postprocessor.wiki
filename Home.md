@@ -13,4 +13,4 @@ Its functions cover:
 # Index
 - FAQ
 - [Sources](https://github.com/clsergent/Snapmaker2Postprocessor/wiki/Sources)
-- License
+- [License](https://github.com/clsergent/Snapmaker2Postprocessor/blob/master/LICENSE.md)
