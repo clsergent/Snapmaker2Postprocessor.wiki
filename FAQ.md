@@ -8,7 +8,7 @@ Otherwise, you can add `--help` and run the post-processor from the Path workben
 ## I encountered this warning: `G0: negative or null speed provided (0.0)`
 No valid (ie. positive float) rapid speed was provided. Rapid speeds are used to quickly move the toolhead in air.
 
-Both vertical and horizontal can be set up for each job in the sub-tab **Default values** of the **Tools** tab:
+Vertical and horizontal speed can be set up for each job in the sub-tab **Default values** of the **Tools** tab:
 
   <img width="395" alt="image" src="https://user-images.githubusercontent.com/26023096/210830134-4ecbf6f0-dd8b-464e-b7b6-b1b93955928e.png">
 
