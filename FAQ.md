@@ -1,5 +1,10 @@
 This page gather recorded questions and issues. It will be updated accordingly.
 
+## How to list post-processor arguments?
+You can print the list of arguments by calling the post-processor as a Macro.
+
+Otherwise, you can add `--help` and run the post-processor from the Path workbench.
+
 ## I encountered this warning: `G0: negative or null speed provided (0.0)`
 No valid (ie. positive float) rapid speed was provided. Rapid speeds are used to quickly move the toolhead in air.
 
