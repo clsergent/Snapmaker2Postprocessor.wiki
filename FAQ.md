@@ -30,3 +30,6 @@ No valid (ie. positive float) feed speed was provided. Feed speeds are used whil
 Vertical and horizontal feed speed (and spindle speed) can be set up for each tool in the sub-tab **Tools** of the **Tools** tab:
 
   <img width="500" alt="tools-tab" src="https://user-images.githubusercontent.com/26023096/213749983-3b8927ae-22a5-4a54-bf82-fba72424b8c7.png">
+
+## How to use the post processor without requiring FreeCAD GUI?
+Add `--no-gui` argument to use the post processor without any call to the FreeCAD GUI. It will however disable thumbnail generation (equivalent to `--no-thumbnail`), and jobs referencing may fail.
