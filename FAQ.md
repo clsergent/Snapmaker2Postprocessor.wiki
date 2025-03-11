@@ -34,5 +34,5 @@ Vertical and horizontal feed speed (and spindle speed) can be set up for each to
 ## How to use the post processor without requiring FreeCAD GUI?
 Add `--no-gui` argument to use the post processor without any call to the FreeCAD GUI. It will however disable thumbnail generation (equivalent to `--no-thumbnail`), and jobs referencing may fail.
 
-## The generated `.nc` file is not recognised by my Snapmaker machine
+## The generated `.nc` file is not recognized by my Snapmaker machine
 Change the extension to `.cnc`.
