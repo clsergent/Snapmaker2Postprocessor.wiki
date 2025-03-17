@@ -3,6 +3,8 @@ This page gather recorded questions and issues. It will be updated accordingly.
 ## How to list post-processor arguments?
 In the *Job Edit* pane, in the *Output* tab, move your mouse over the *Arguments* field. A tooltip will appear with the allowed arguments.
 
+## I use FreeCAD < 1.0, is this postprocessor working?
+Probably not as the API has changed a lot with FreeCAD 1.0. You can use the old version of this postprocessor from [old branch](https://github.com/clsergent/Snapmaker2Postprocessor/tree/old).
 
 ## How to add a post-processor argument?
 In the *Job Edit* pane, edit the *Arguments* field of the *Output* tab to add arguments, separated by a space:
