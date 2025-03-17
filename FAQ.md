@@ -1,9 +1,7 @@
 This page gather recorded questions and issues. It will be updated accordingly.
 
 ## How to list post-processor arguments?
-You can print the list of arguments by calling the post-processor as a Macro.
-
-Otherwise, you can add `--help` and run the post-processor from the Path workbench.
+In the *Job Edit* pane, in the *Output* tab, move your mouse over the *Arguments* field. A tooltip will appear with the allowed arguments.
 
 
 ## How to add a post-processor argument?
