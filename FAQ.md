@@ -7,7 +7,7 @@ In the *Job Edit* pane, in the *Output* tab, move your mouse over the *Arguments
 Probably not as the API has changed a lot with FreeCAD 1.0. You can use the old version of this postprocessor from [old branch](https://github.com/clsergent/Snapmaker2Postprocessor/tree/old).
 
 ## I want to use the 200W module
-Add argument `--toolhead=200W` for this module. Default is 50W (same as adding `--toolhead=50W`).
+Add argument `--toolhead=200W_CNC` for this module. The 50W toolhead can be used with `--toolhead=50W_CNC`.
 
 ## How to add a post-processor argument?
 In the *Job Edit* pane, edit the *Arguments* field of the *Output* tab to add arguments, separated by a space:
